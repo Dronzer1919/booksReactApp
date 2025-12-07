@@ -1,0 +1,37 @@
+# Node.js
+node_modules/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+/dist/
+/build/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# React
+reactFrontend7dec/node_modules/
+reactBackend7dec/node_modules/
+
+# Misc
+*.tgz
+
+# Ignore stats and scripts output
+reactBackend7dec/stats/
+reactBackend7dec/scripts/
+
+# Ignore public build artifacts
+reactFrontend7dec/public/
+reactBackend7dec/public/
